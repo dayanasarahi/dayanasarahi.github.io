@@ -139,7 +139,7 @@ Diseño y ejecución de pruebas funcionales para una aplicación móvil Android,
 - Ejecución de pruebas móviles.
 - Documentación de defectos y evidencias.
 
-Documentación del proyecto próximamente disponible.
+[Ver proyecto completo](./proyecto-urban-lunch/README.md)
 
 ---
 
