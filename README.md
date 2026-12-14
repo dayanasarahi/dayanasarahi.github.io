@@ -100,8 +100,6 @@ Automatización del flujo de solicitud de un servicio de transporte, incluyendo 
 
 **Resultado:** 9 de 9 pruebas automatizadas aprobadas en la ejecución final.
 
-Documentación del proyecto próximamente disponible.
-
 ---
 
 ### 05. Urban Scooter - Proyecto integral de QA
