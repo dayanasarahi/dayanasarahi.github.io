@@ -100,6 +100,10 @@ Automatización del flujo de solicitud de un servicio de transporte, incluyendo 
 
 **Resultado:** 9 de 9 pruebas automatizadas aprobadas en la ejecución final.
 
+[Ver proyecto completo](./proyecto-urban-routes/README.md)
+
+[Consultar código fuente en GitHub](https://github.com/dayanasarahi/qa-project-Urban-Routes-es)
+
 ---
 
 ### 05. Urban Scooter - Proyecto integral de QA
