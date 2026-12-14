@@ -151,7 +151,7 @@ Análisis de registros del servidor y consultas a bases de datos para identifica
 
 **Herramientas:** SQL, Linux y terminal.
 
-Documentación del proyecto próximamente disponible.
+[Ver proyecto completo](./proyecto-sql-logs/README.md)
 
 ---
 
