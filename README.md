@@ -122,7 +122,7 @@ Proyecto final de QA Engineering enfocado en la validación de una plataforma de
 
 **Herramientas:** Postman, Jira, Chrome DevTools y Android Studio.
 
-Documentación del proyecto próximamente disponible.
+[Ver proyecto completo](./proyecto-urban-scooter/README.md)
 
 ---
 
